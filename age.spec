@@ -1,22 +1,22 @@
-%define		vendor_version	1.3.1
+%define		vendor_version	1.3.2
 
 Summary:	A simple, modern and secure encryption tool
 Name:		age
-Version:	1.3.1
+Version:	1.3.2
 Release:	1
 License:	BSD
 Group:		Applications/File
 #Source0Download: https://github.com/FiloSottile/age/releases
 Source0:	https://github.com/FiloSottile/age/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	48cd20789fbb89d8c9ec70e041721efb
+# Source0-md5:	2388237fe6438f8fe75ed17172f21474
 # cd %{name}-%{version}
 # go mod vendor
 # cd ..
 # tar cJf %{name}-vendor-%{version}.tar.xz %{name}-%{version}/vendor
 Source1:	%{name}-vendor-%{vendor_version}.tar.xz
-# Source1-md5:	fea6d459e04a17650230b5467f087543
+# Source1-md5:	bbebcdf5678b18cd76eca20732ca22e9
 URL:		https://age-encryption.org
-BuildRequires:	golang >= 1.24.0
+BuildRequires:	golang >= 1.25.0
 BuildRequires:	rpm-build >= 4.6
 BuildRequires:	rpmbuild(macros) >= 2.009
 BuildRequires:	tar >= 1:1.22
