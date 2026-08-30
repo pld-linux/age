@@ -17,7 +17,6 @@ Source1:	%{name}-vendor-%{vendor_version}.tar.xz
 # Source1-md5:	fea6d459e04a17650230b5467f087543
 URL:		https://age-encryption.org
 BuildRequires:	golang >= 1.24.0
-BuildRequires:	ronn
 BuildRequires:	rpm-build >= 4.6
 BuildRequires:	rpmbuild(macros) >= 2.009
 BuildRequires:	tar >= 1:1.22
@@ -41,8 +40,6 @@ config options, and UNIX-style composability.
 
 %build
 %__go build -v -mod=vendor -o bin ./cmd/...
-
-/usr/bin/ronn --roff doc/*.ronn
 
 %install
 rm -rf $RPM_BUILD_ROOT
