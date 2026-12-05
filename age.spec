@@ -2,13 +2,13 @@
 
 Summary:	A simple, modern and secure encryption tool
 Name:		age
-Version:	1.3.2
+Version:	1.4.0
 Release:	1
 License:	BSD
 Group:		Applications/File
 #Source0Download: https://github.com/FiloSottile/age/releases
 Source0:	https://github.com/FiloSottile/age/archive/v%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	2388237fe6438f8fe75ed17172f21474
+# Source0-md5:	22da30646ba1737e55391e3d70a11111
 # cd %{name}-%{version}
 # go mod vendor
 # cd ..
